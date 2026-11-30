@@ -634,6 +634,16 @@
       "verified": true,
       "logoURI": "https://raw.githubusercontent.com/superset-finance/token-metadata/main/tGBP/logo.png",
       "tags": []
+    },
+    {
+      "chainId": 101,
+      "name": "OpenUSD",
+      "symbol": "OUSD",
+      "address": "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
+      "decimals": 6,
+      "verified": true,
+      "logoURI": "https://token-metadata.bridge.xyz/images/ousd.svg",
+      "tags": []
     }
   ]
 }
