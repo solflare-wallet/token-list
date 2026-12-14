@@ -183,7 +183,7 @@
       "address": "CETES7CKqqKQizuSN6iWQwmTeFRjbJR6Vw2XRKfEDR8f",
       "decimals": 6,
       "verified": true,
-      "logoURI": "https://stablebonds.s3.us-west-2.amazonaws.com/stablebond/spl-cetes.png",
+      "logoURI": "https://api.etherfuse.com/images/token/cetes/image.png",
       "tags": []
     },
     {
@@ -193,7 +193,27 @@
       "address": "EuroszHk1AL7fHBBsxgeGHsamUqwBpb26oEyt9BcfZ6G",
       "decimals": 6,
       "verified": true,
-      "logoURI": "https://stablebonds.s3.us-west-2.amazonaws.com/stablebond/spl-eurob.png",
+      "logoURI": "https://api.etherfuse.com/images/token/eurob/image.png",
+      "tags": []
+    },
+    {
+      "chainId": 101,
+      "name": "Etherfuse GILTS",
+      "symbol": "GILTS",
+      "address": "GiLTSeSFnNse7xQVYeKdMyckGw66AoRmyggGg1NNd4yr",
+      "decimals": 6,
+      "verified": true,
+      "logoURI": "https://api.etherfuse.com/images/token/gilts/image.png",
+      "tags": []
+    },
+    {
+      "chainId": 101,
+      "name": "Etherfuse MEXe",
+      "symbol": "MEXe",
+      "address": "MEXeQE5UjuusUoyS2KxbUXp6o21YbbBJaNvPMMEfr4y",
+      "decimals": 6,
+      "verified": true,
+      "logoURI": "https://api.etherfuse.com/images/token/mexe/image.png",
       "tags": []
     },
     {
@@ -203,7 +223,7 @@
       "address": "BRNTNaZeTJANz9PeuD8drNbBHwGgg7ZTjiQYrFgWQ48p",
       "decimals": 6,
       "verified": true,
-      "logoURI": "https://stablebonds.s3.us-west-2.amazonaws.com/stablebond/spl-tesouro.png",
+      "logoURI": "https://api.etherfuse.com/images/token/tesouro/image.png",
       "tags": []
     },
     {
@@ -213,7 +233,7 @@
       "address": "USTRYnGgcHAhdWsanv8BG6vHGd4p7UGgoB9NRd8ei7j",
       "decimals": 6,
       "verified": true,
-      "logoURI": "https://stablebonds.s3.us-west-2.amazonaws.com/stablebond/spl-ustry.png",
+      "logoURI": "https://api.etherfuse.com/images/token/ustry/image.png",
       "tags": []
     },
     {
