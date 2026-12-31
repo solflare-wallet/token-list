@@ -644,6 +644,16 @@
       "verified": true,
       "logoURI": "https://token-metadata.bridge.xyz/images/ousd.svg",
       "tags": []
+    },
+    {
+      "chainId": 101,
+      "name": "SOL Square",
+      "symbol": "SOLsq",
+      "address": "BQqgKVKJanaaZWpCH78VbtoZ2r6C7hwsURbQsLZajDFg",
+      "decimals": 6,
+      "verified": true,
+      "logoURI": "https://get-parabolaprotocol.com/brand/parabola-mark.png",
+      "tags": []
     }
   ]
 }
